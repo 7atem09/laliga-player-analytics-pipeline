@@ -4,6 +4,7 @@ After=network-online.target
 
 [Service]
 Type=oneshot
+# Replace with your local Linux username
 User=m1kux
 Group=analytics_team
 ExecStart=/usr/local/bin/run-stats-pipeline.sh

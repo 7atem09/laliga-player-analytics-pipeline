@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-PROJECT_DIR="/home/m1kux/projects/laliga-player-analytics-pipeline"
+# Override via PIPELINE_PROJECT_DIR if deploying outside $HOME/projects
+PROJECT_DIR="${PIPELINE_PROJECT_DIR:-$HOME/projects/laliga-player-analytics-pipeline}"
 PYTHON_BIN="$PROJECT_DIR/.venv/bin/python"
 SCRIPT="$PROJECT_DIR/src/run_pipeline.py"
 
