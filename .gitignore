@@ -10,3 +10,7 @@ logs/
 output/
 *.log
 *.json
+
+# VIM swap files
+*.swp
+*.swo
