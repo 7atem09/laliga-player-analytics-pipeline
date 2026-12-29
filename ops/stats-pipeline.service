@@ -1,0 +1,9 @@
+[Unit]
+Description=La Liga Player Analytics Automated Pipeline
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=m1kux
+Group=analytics_team
+ExecStart=/usr/local/bin/run-stats-pipeline.sh

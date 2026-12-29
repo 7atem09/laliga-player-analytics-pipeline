@@ -1,0 +1,10 @@
+[Unit]
+Description=Run La Liga Player Analytics Pipeline Daily
+
+[Timer]
+OnCalendar=daily
+Persistent=true
+Unit=stats-pipeline.service
+
+[Install]
+WantedBy=timers.target
