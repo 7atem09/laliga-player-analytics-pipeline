@@ -13,7 +13,7 @@ sudo usermod -aG "$GROUP" "$TARGET_USER"
 sudo mkdir -p "$BASE_DIR"/{raw,clean,logs}
 
 # 3. Assign group ownership and lock permissions to 3770 (SGID + Sticky Bit)
-sudo chown -R root:"$GROUP" "$BASE_DIR"
+sudo chown root:"$GROUP" "$BASE_DIR" "$BASE_DIR/raw" "$BASE_DIR/clean" "$BASE_DIR/logs"
 sudo chmod 3770 "$BASE_DIR" "$BASE_DIR/raw" "$BASE_DIR/clean" "$BASE_DIR/logs"
 
 echo "Workspace ready at $BASE_DIR (group: $GROUP, perms: 3770)"
