@@ -1,0 +1,12 @@
+# Python virtual environment & cache
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Local data dumps, logs, and generated runtime outputs
+data/
+logs/
+output/
+*.log
+*.json
